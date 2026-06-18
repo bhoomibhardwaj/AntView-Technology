@@ -1,0 +1,6 @@
+{
+  "name": "Antview CTO Portal",
+  "description": "Official candidate portal and website for the Antview Technologies CTO Selection Challenge, featuring responsive web presentation, secure applicant login, and dynamic evaluation visualizations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
